@@ -10,7 +10,8 @@ Please complete one or more react components that fulfill the following requirem
 
 2) Create one or more react components that replicate the functionality and design of this select box.
 
-3) Please complete this in a new branch.
+3) Please complete this and send a result as a zip file to luiscampos555@outlook.com
+   You can ask any questions along the way if you need help on anything or clarification through the email.
 
 #### Requirements
 
